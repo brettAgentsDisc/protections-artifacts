@@ -14,6 +14,7 @@
 ./behavior/rules/cross-platform/command_and_control_suspicious_curl_execution_via_nodejs.toml
 ./behavior/rules/cross-platform/command_and_control_velociraptor_suspicious_shell_execution.toml
 ./behavior/rules/cross-platform/credential_access_bun_script_attempted_to_access_imds_metadata.toml
+./behavior/rules/cross-platform/credential_access_multiple_credentials_access_via_genai_tool.toml
 ./behavior/rules/cross-platform/credential_access_potential_cloud_credential_harvesting_via_bun.toml
 ./behavior/rules/cross-platform/credential_access_potential_credential_harvesting_via_python.toml
 ./behavior/rules/cross-platform/credential_access_potential_credential_validation_via_sudo_from_unusual_parent.toml
@@ -118,7 +119,6 @@
 ./behavior/rules/linux/defense_evasion_potential_fileless_execution_sequence.toml
 ./behavior/rules/linux/defense_evasion_potential_fileless_execution_via_exec_followed_by_memory_file_descriptor.toml
 ./behavior/rules/linux/defense_evasion_potential_fileless_execution_via_memory_file_descriptor_by_lolbin.toml
-./behavior/rules/linux/defense_evasion_potential_fileless_execution_via_memory_file_descriptor_from_interpreter.toml
 ./behavior/rules/linux/defense_evasion_potential_fileless_execution_via_o_tmpfile.toml
 ./behavior/rules/linux/defense_evasion_potential_instruction_pointer_modification_via_ptrace.toml
 ./behavior/rules/linux/defense_evasion_potential_loadable_kernel_module_load_via_memory_file_descriptor.toml
@@ -144,7 +144,6 @@
 ./behavior/rules/linux/defense_evasion_ptrace_memory_write_followed_by_register_modification.toml
 ./behavior/rules/linux/defense_evasion_ptrace_register_read_followed_by_modification.toml
 ./behavior/rules/linux/defense_evasion_shared_memory_file_turned_executable_by_suspicious_parent.toml
-./behavior/rules/linux/defense_evasion_shared_object_file_creation_and_immediate_preload.toml
 ./behavior/rules/linux/defense_evasion_shared_object_injection_via_process_environment_variable.toml
 ./behavior/rules/linux/defense_evasion_shell_command_execution_via_kworker.toml
 ./behavior/rules/linux/defense_evasion_shell_execution_of_non_executable_file.toml
@@ -213,14 +212,8 @@
 ./behavior/rules/linux/execution_suspicious_execution_via_setsid_and_nohup.toml
 ./behavior/rules/linux/execution_suspicious_file_downloaded_by_curl_wget_and_piped_to_interpreter.toml
 ./behavior/rules/linux/execution_suspicious_interactive_terminal_spawn.toml
-./behavior/rules/linux/execution_suspicious_lua_command_execution.toml
 ./behavior/rules/linux/execution_suspicious_mining_process_events.toml
 ./behavior/rules/linux/execution_suspicious_netcat_execution.toml
-./behavior/rules/linux/execution_suspicious_perl_command_execution.toml
-./behavior/rules/linux/execution_suspicious_php_command_execution.toml
-./behavior/rules/linux/execution_suspicious_python_command_execution.toml
-./behavior/rules/linux/execution_suspicious_python_encoded_payload_execution.toml
-./behavior/rules/linux/execution_suspicious_ruby_command_execution.toml
 ./behavior/rules/linux/execution_suspicious_shell_command_execution_via_node.js_parent.toml
 ./behavior/rules/linux/execution_suspicious_shell_execution_via_java_application.toml
 ./behavior/rules/linux/execution_suspicious_xdg_open_command_execution.toml
@@ -262,6 +255,7 @@
 ./behavior/rules/linux/persistence_suspicious_web_server_child_process.toml
 ./behavior/rules/linux/persistence_system_v_init_(init.d)_executed_binary_from_unusual_location.toml
 ./behavior/rules/linux/persistence_tainted_kernel_object_created_and_immediately_loaded.toml
+./behavior/rules/linux/persistence_tainted_loadable_kernel_module_loaded_from_unusual_location.toml
 ./behavior/rules/linux/persistence_unusual_command_execution_via_cron.toml
 ./behavior/rules/linux/persistence_unusual_command_execution_via_systemd_scheduled_task.toml
 ./behavior/rules/linux/persistence_unusual_ssh_parent_child_execution.toml
@@ -379,6 +373,7 @@
 ./behavior/rules/macos/defense_evasion_base64_encoded_string_execution_via_osascript.toml
 ./behavior/rules/macos/defense_evasion_decoded_or_decrypted_payload_written_to_suspicious_directory.toml
 ./behavior/rules/macos/defense_evasion_decoy_file_open_via_preview_app.toml
+./behavior/rules/macos/defense_evasion_diagnostic:_file_hidden_via_chflags.toml
 ./behavior/rules/macos/defense_evasion_dylib_load_via_ssh_keygen.toml
 ./behavior/rules/macos/defense_evasion_dylib_loaded_by_process_in_suspicious_location.toml
 ./behavior/rules/macos/defense_evasion_elastic_endpoint_security_kernel_extension_unload.toml
